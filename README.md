@@ -1,169 +1,172 @@
-# PixelSqueeze Free v2.0.0 – Production Edition
+# 🗜️ PixelSqueeze Free – Image Compression Tool
 
-Compress Images Without Quality Loss
+PixelSqueeze Free is a modern desktop application designed to compress images quickly and efficiently without noticeable quality loss. It supports batch processing, drag & drop, and real-time progress tracking.
 
-✔ Drag & Drop | Batch Processing  
-✔ Preserve Folder Structure  
-✔ JPG / PNG / WEBP / HEIC  
-✔ Pause & Resume  
-✔ Skip Existing Files  
-✔ Live Speed, ETA, Counters  
-✔ Auto-Open Output Folder  
-✔ Logging & Crash Safety  
+This version is **ad-supported** to keep it free for everyone.
 
 ---
 
-## 🚀 Overview
+## 🚀 Features
 
-PixelSqueeze Free is a professional-grade desktop image compression tool built with Python. It allows you to batch compress images efficiently while preserving visual quality.
-
-Designed for speed, simplicity, and reliability, it supports parallel processing, smart recompression, and real-time progress tracking.
-
----
-
-## ✨ Features
-
-- Drag & Drop support (requires optional dependency)
-- Batch processing with multi-threading
-- Preserve folder structure
-- Multiple formats:
-  - Input: JPG, PNG, BMP, GIF, TIFF, WEBP, HEIC
-  - Output: JPG, PNG, WEBP
-- Smart recompression detection
-- Skip existing files
-- Pause & Resume
-- Live stats:
-  - Speed (files/sec)
-  - ETA
-  - Done / Skipped / Failed counters
-- Size saved analytics
-- Auto open output folder
-- Crash-safe logging
+- ⚡ Fast batch image compression  
+- 🖼️ Supports JPG, PNG, WEBP, HEIC  
+- 📂 Preserve folder structure  
+- 🖱️ Drag & drop files and folders  
+- ⏸️ Pause and resume processing  
+- ⏭️ Skip existing files  
+- 📊 Live progress bar, ETA, and speed  
+- 💾 Smart recompression (avoids larger outputs)  
+- 📉 Shows total size saved  
+- 🔄 Multi-threaded processing for speed  
+- 📁 Auto-open output folder  
+- 📜 Crash-safe logging system  
+- 💻 Clean modern dark UI  
+- 📢 Rotating ad banner (non-intrusive)
 
 ---
 
-## 📦 Requirements
+## 🧰 Use Cases
 
-Install dependencies:
-
-pip install pillow ttkbootstrap
-
-Optional:
-
-pip install tkinterdnd2 pillow-heif
-
----
-
-## 🖥️ How to Run
-
-python main.py
+- Compress images for websites  
+- Optimize photos for storage  
+- Prepare images for social media  
+- Reduce file size before uploading  
+- Batch compress large image collections  
+- Optimize assets for apps or games  
+- Clean up storage on disk or external drives  
 
 ---
 
-## 🧭 Usage Guide
+## ⚙️ How to Use
 
-1. Launch the app  
-2. Add images:
-   - Click ➕ Files
-   - Click 📂 Folder
-   - Or drag & drop files  
-3. Select output format (JPG / PNG / WEBP)  
-4. Adjust quality & image limit  
-5. Choose output folder  
-6. Click ▶ Start  
+1. Add images:
+   - Click **➕ Files** to select files  
+   - Click **📂 Folder** to scan a folder  
+   - Or drag & drop files into the app  
 
----
+2. Select output format:
+   - JPG (Photos)  
+   - PNG (Graphics)  
+   - WEBP (Web)  
 
-## ⚙️ Options Explained
+3. Adjust settings:
+   - Quality (1–100)  
+   - Max images limit  
+   - Preserve folder structure  
+   - Skip existing files  
 
-- Quality → Compression level (1–100)  
-- Max Images → Free version limit (max 50)  
-- Preserve Folder Structure → Keeps original directory layout  
-- Skip Existing → Avoid overwriting processed files  
-- Auto Open Output Folder → Opens folder after completion  
+4. Select output folder using **Select Output**
 
----
+5. Click **▶ Start** to begin compression  
 
-## 🧠 Smart Compression Logic
-
-- Converts images efficiently using Pillow  
-- Avoids recompression if output is larger than input  
-- Skips files intelligently when needed  
+6. Use controls:
+   - ⏸ Pause  
+   - ▶ Resume  
+   - 🧹 Clear list  
 
 ---
 
-## 📊 Logging
+## 📦 Download (EXE)
 
-Logs are stored at:
+Go to the **Releases** section and download:
 
-~/.pixelsqueezefree/pixelsqueezefree.log
+PixelSqueezeFree.exe
 
-- Rotating logs (max 1MB per file)  
-- Keeps last 3 backups  
-- Records errors and processing issues  
 
----
-
-## ⚡ Performance
-
-- Uses ThreadPoolExecutor for parallel processing  
-- Thread count auto-adjusts based on CPU cores  
-- Real-time speed and ETA calculation  
+No installation required — just run the executable.
 
 ---
 
-## 📁 Output Behavior
+## ⚠️ Important Notes
 
-- Maintains folder structure (optional)  
-- Automatically creates missing directories  
-- Opens output folder after processing (optional)  
+- Windows SmartScreen may show a warning (normal for unsigned EXE)  
+- Click **More Info → Run Anyway** if prompted  
+- Antivirus may flag PyInstaller builds as false positives  
+- Always verify output quality before deleting originals  
+- HEIC support requires proper system compatibility  
 
 ---
 
-## 🛑 Limitations (Free Version)
+## 💡 Tips for Best Results
 
-- Maximum 50 images per batch  
-- For higher limits, upgrade to Pro version  
+- Use **WEBP** for best compression vs quality balance  
+- Lower quality (70–85) for web use  
+- Use **JPG** for photos, **PNG** for graphics  
+- Enable **Skip Existing** to avoid reprocessing files  
+- Process large batches in smaller groups for stability  
+- Use SSD for faster performance  
+- Monitor saved size to optimize output  
+
+---
+
+## 📢 Ads & Support
+
+This free version includes **small banner ads**:
+
+- Ads rotate automatically  
+- Click to open product/tool pages  
+- ❌ No tracking  
+- ❌ No background processing  
+- ❌ No data collection  
+
+🙏 Ads help support development and keep the tool free.
+
+---
+
+## 💎 Pro Version
+
+A **Pro version (no ads + higher limits)** is available with a cleaner experience.
+
+👉 Upgrade here:  
+https://matetools.gumroad.com  
 
 ---
 
 ## 🛠️ Built With
 
-- Python 3  
-- Tkinter + ttkbootstrap (UI)  
-- Pillow (image processing)  
-- Threading (parallel execution)  
+- Python  
+- Tkinter  
+- ttkbootstrap  
+- Pillow (PIL)  
+- pillow-heif  
+- threading  
+- concurrent.futures  
 
 ---
 
-## 📢 Credits
+## 👨‍💻 Developer
 
-Developed by Mate Technologies  
+**Mate Technologies**  
 https://matetools.gumroad.com  
 
 ---
 
 ## 📄 License
 
-Free for personal and commercial use.  
-Do not redistribute without permission.  
+This project is distributed for personal and commercial use.  
+Please do not redistribute modified versions without permission.
 
 ---
 
-## 💡 Notes
+## ⭐ Support
 
-- HEIC support requires pillow-heif  
-- Drag & Drop requires tkinterdnd2  
-- Works on Windows, macOS, and Linux  
+If you find this tool useful:
+
+- ⭐ Star the repo  
+- 🔗 Share it  
+- 💎 Consider upgrading to Pro  
 
 ---
-
-## ❤️ Support
-
-If you find this useful, consider supporting development via Gumroad.
-
-
 
 ## 📷 Preview
 
-*(Add screenshots here in your repo for better presentation)*
+<img alt="PixelSqueeze-Free" src="https://github.com/rogers-cyber/PixelSqueeze-Free/blob/main/PixelSqueeze-Free.jpg" />
+<img alt="PixelSqueeze-Free" src="https://github.com/rogers-cyber/PixelSqueeze-Free/blob/main/PixelSqueeze-Free%202.jpg" />
+<img alt="PixelSqueeze-Free" src="https://github.com/rogers-cyber/PixelSqueeze-Free/blob/main/PixelSqueeze-Free%203.jpg" />
+
+---
+
+## 🔥 Version
+
+**PixelSqueeze Free (Ad-Supported)**  
+Release v2.0.0
